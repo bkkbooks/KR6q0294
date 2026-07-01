@@ -1,0 +1,1419 @@
+canonical_identifier: bkk:krp/KR6q0294/v1
+canonical_location: https://kanripo.org/bkk/KR6q0294/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 瞎堂慧遠禪師廣錄
+  identifiers:
+    alt_id:
+    - X69n1360
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1360.xml
+    old_id: X69n1360
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0294_000.yaml, hash: 'sha256:6e9262b20af81195ae9a6f97d258007243ce3fb1eea1725b98efb882383cec7a'}
+  - {seq: 1, filename: KR6q0294_001.yaml, hash: 'sha256:e5ceeca677a3c53082d7364ea18a2cc395c8d55488d7dc2efe8a98d358fe7aff'}
+  - {seq: 2, filename: KR6q0294_002.yaml, hash: 'sha256:656a46ce3847a71c0cd8a810b449f1432079657624583dce7e1c8d57391f2b04'}
+  - {seq: 3, filename: KR6q0294_003.yaml, hash: 'sha256:b2751ce0547858caae013d1d93cd30d8cdb0fe2d403565d5f21943ce724c7f82'}
+  - {seq: 4, filename: KR6q0294_004.yaml, hash: 'sha256:818f3f6aa7aa5e9d273e42e932dbb5a35f09b642e4d4a558fc6c359424ef1133'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0294_000.markers.yaml, hash: 'sha256:771d32445f0c92ca37716c8a816cac3223a29b88a25c1cd6685002a2331ce1eb'}
+  - {seq: 1, role: markers, filename: assets/KR6q0294_001.markers.yaml, hash: 'sha256:bfc73881686b20092f44f0ef791d6a77af3218d4ffc3ceaac2a61575cf769a3e'}
+  - {seq: 2, role: markers, filename: assets/KR6q0294_002.markers.yaml, hash: 'sha256:ae0ca1314a5f04decfb7d4f387b0e3f800758b2e2c90a2b3bdadb89e4db1718c'}
+  - {seq: 3, role: markers, filename: assets/KR6q0294_003.markers.yaml, hash: 'sha256:864b08f52a8a3f7f74b8bab1f0e813c63752f4e7cf2205287899757947cade56'}
+  - {seq: 4, role: markers, filename: assets/KR6q0294_004.markers.yaml, hash: 'sha256:e089ab411d40570fe8a5d0a48c3875ca598c5f8e236a94c33d1aa3cdc89ca183'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0294_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1360-A
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0294_X_000-mulu-2
+    span:
+    - front
+    - 106
+    - 106
+  label: 佛海瞎堂禪師廣錄目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0294_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 19128
+  label: 佛海瞎堂禪師廣錄卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0294_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 滁州龍蟠山壽聖禪院語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0294_X_001-mulu-2
+    span:
+    - body
+    - 1706
+    - 1706
+  label: 滁州琅瑘山開化禪院語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0294_X_001-mulu-3
+    span:
+    - body
+    - 2991
+    - 2991
+  label: 婺州普濟禪院語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0294_X_001-mulu-4
+    span:
+    - body
+    - 4668
+    - 4668
+  label: 衢州子湖山定業禪院語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0294_X_001-mulu-5
+    span:
+    - body
+    - 6263
+    - 6263
+  label: 衢州報恩光孝禪院語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0294_X_001-mulu-6
+    span:
+    - body
+    - 9428
+    - 9428
+  label: 潭州南嶽山南臺禪院語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0294_X_001-mulu-7
+    span:
+    - body
+    - 11211
+    - 11211
+  label: 台州護國廣恩禪寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0294_X_001-mulu-8
+    span:
+    - body
+    - 13064
+    - 13064
+  label: 台州天台山景德國清禪寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0294_X_001-mulu-9
+    span:
+    - body
+    - 16362
+    - 16362
+  label: 台州浮山鴻福禪寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 10508
+  label: 佛海瞎堂禪師廣錄卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 靈隱佛海禪師入　內陞座錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-mulu-2
+    span:
+    - body
+    - 703
+    - 703
+  label: 靈隱佛海遠和尚受禪師號謝恩陞堂語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-mulu-3
+    span:
+    - body
+    - 1786
+    - 1786
+  label: 謝表
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-mulu-4
+    span:
+    - body
+    - 2201
+    - 2201
+  label: 特賜佛海禪師住靈隱　奏對語錄（乾道七年正月二十日）
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-mulu-5
+    span:
+    - body
+    - 3249
+    - 3249
+  label: 特賜佛海禪師住靈隱　奏對語錄（乾道八年正月二十八日）
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-mulu-6
+    span:
+    - body
+    - 3865
+    - 3865
+  label: 特賜佛海禪師住靈隱　奏對語錄（乾道八年八月六日）
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-mulu-7
+    span:
+    - body
+    - 5056
+    - 5056
+  label: 特賜佛海禪師住靈隱　奏對語錄（乾道九年四月二日）
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-mulu-8
+    span:
+    - body
+    - 5980
+    - 5980
+  label: 特賜佛海禪師住靈隱　奏對語錄（淳熈元年四月初七日）
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-mulu-9
+    span:
+    - body
+    - 9910
+    - 9910
+  label: 李運使郎中
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-mulu-10
+    span:
+    - body
+    - 10011
+    - 10011
+  label: No. 1360-B 佛海禪師語錄後序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-mulu-11
+    span:
+    - body
+    - 10171
+    - 10171
+  label: No. 1360-C 靈隱佛海禪師語錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0294_X_002-mulu-12
+    span:
+    - body
+    - 10433
+    - 10433
+  label: No. 1360-D
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0294_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 14023
+  label: 佛海瞎堂禪師語錄卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0294_X_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 佛海禪師小參普說
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0294_X_003-mulu-2
+    span:
+    - body
+    - 5878
+    - 5878
+  label: 佛海禪師書法語
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0294_X_003-mulu-3
+    span:
+    - body
+    - 5885
+    - 5885
+  label: 與宗直閣
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0294_X_003-mulu-4
+    span:
+    - body
+    - 6543
+    - 6543
+  label: 答蘇侍郎
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0294_X_003-mulu-5
+    span:
+    - body
+    - 7813
+    - 7813
+  label: 答陳判院
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0294_X_003-mulu-6
+    span:
+    - body
+    - 8104
+    - 8104
+  label: 答陳郎中
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0294_X_003-mulu-7
+    span:
+    - body
+    - 9164
+    - 9164
+  label: 答上藍乘長老嗣書
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0294_X_003-mulu-8
+    span:
+    - body
+    - 9764
+    - 9764
+  label: 答資德本長老嗣書
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0294_X_003-mulu-9
+    span:
+    - body
+    - 10149
+    - 10149
+  label: 法語示禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0294_X_003-mulu-10
+    span:
+    - body
+    - 13009
+    - 13009
+  label: 示日本國覺阿
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0294_X_003-mulu-11
+    span:
+    - body
+    - 13355
+    - 13355
+  label: 機緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 10136
+  label: 佛海瞎堂禪師語錄卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 頌古
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-2
+    span:
+    - body
+    - 2528
+    - 2528
+  label: 讚佛祖
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-3
+    span:
+    - body
+    - 2531
+    - 2531
+  label: 釋迦出山相
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-4
+    span:
+    - body
+    - 2571
+    - 2571
+  label: 觀音大士
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-5
+    span:
+    - body
+    - 2595
+    - 2595
+  label: 布袋和尚恭依
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-6
+    span:
+    - body
+    - 2601
+    - 2601
+  label: 聖上韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-7
+    span:
+    - body
+    - 2653
+    - 2653
+  label: 誌公和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-8
+    span:
+    - body
+    - 2717
+    - 2717
+  label: 維摩居士(趙觀使請讚)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-9
+    span:
+    - body
+    - 2774
+    - 2774
+  label: 金華聖者
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-10
+    span:
+    - body
+    - 2822
+    - 2822
+  label: 達磨祖師
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-11
+    span:
+    - body
+    - 2850
+    - 2850
+  label: 鹽官和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-12
+    span:
+    - body
+    - 2878
+    - 2878
+  label: 雪峯和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-13
+    span:
+    - body
+    - 2920
+    - 2920
+  label: 長髭和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-14
+    span:
+    - body
+    - 2962
+    - 2962
+  label: 臨濟和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-15
+    span:
+    - body
+    - 3055
+    - 3055
+  label: 雲門大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-16
+    span:
+    - body
+    - 3115
+    - 3115
+  label: 普化和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-17
+    span:
+    - body
+    - 3182
+    - 3182
+  label: 木平和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-18
+    span:
+    - body
+    - 3250
+    - 3250
+  label: 船子和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-19
+    span:
+    - body
+    - 3310
+    - 3310
+  label: 香林遠和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-20
+    span:
+    - body
+    - 3343
+    - 3343
+  label: 楊岐和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-21
+    span:
+    - body
+    - 3418
+    - 3418
+  label: 玉泉皓和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-22
+    span:
+    - body
+    - 3484
+    - 3484
+  label: 典午和尚(塗毒巖主請讚)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-23
+    span:
+    - body
+    - 3608
+    - 3608
+  label: 大慧禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-24
+    span:
+    - body
+    - 3686
+    - 3686
+  label: 偈頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-25
+    span:
+    - body
+    - 3688
+    - 3688
+  label: 楞嚴六根
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-26
+    span:
+    - body
+    - 3692
+    - 3692
+  label: 非眼能見
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-27
+    span:
+    - body
+    - 3724
+    - 3724
+  label: 無耳能聞
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-28
+    span:
+    - body
+    - 3756
+    - 3756
+  label: 無鼻齅香
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-29
+    span:
+    - body
+    - 3788
+    - 3788
+  label: 異舌知味
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-30
+    span:
+    - body
+    - 3820
+    - 3820
+  label: 非身覺觸
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-31
+    span:
+    - body
+    - 3852
+    - 3852
+  label: 意根了知
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-32
+    span:
+    - body
+    - 3884
+    - 3884
+  label: 子湖有狗上取人頭中取人心下取人足
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-33
+    span:
+    - body
+    - 3984
+    - 3984
+  label: 瞎堂三句
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-34
+    span:
+    - body
+    - 4098
+    - 4098
+  label: 四威儀(一七三五言)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-35
+    span:
+    - body
+    - 4170
+    - 4170
+  label: 不顯名大檀越請偈(五首)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-36
+    span:
+    - body
+    - 4320
+    - 4320
+  label: 答松窻居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-37
+    span:
+    - body
+    - 4353
+    - 4353
+  label: 寄超然居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-38
+    span:
+    - body
+    - 4386
+    - 4386
+  label: 答曾侍郎
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-39
+    span:
+    - body
+    - 4474
+    - 4474
+  label: 寄汪狀元
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-40
+    span:
+    - body
+    - 4506
+    - 4506
+  label: 答葛通判
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-41
+    span:
+    - body
+    - 4538
+    - 4538
+  label: 示李才翁宣教
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-42
+    span:
+    - body
+    - 4572
+    - 4572
+  label: 朱伯可求頌(并引)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-43
+    span:
+    - body
+    - 4732
+    - 4732
+  label: 錢知縣祈嗣求頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-44
+    span:
+    - body
+    - 4767
+    - 4767
+  label: 王知縣求頌(無一居士)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-45
+    span:
+    - body
+    - 4810
+    - 4810
+  label: 葛通判請益非心非佛因緣以偈示之
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-46
+    span:
+    - body
+    - 4853
+    - 4853
+  label: 李撫幹牧牛圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-47
+    span:
+    - body
+    - 4948
+    - 4948
+  label: 和石解元白蓮
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-48
+    span:
+    - body
+    - 5010
+    - 5010
+  label: 國清振錫橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-49
+    span:
+    - body
+    - 5049
+    - 5049
+  label: 雙林無著軒
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-50
+    span:
+    - body
+    - 5094
+    - 5094
+  label: 遊劉阮洞
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-51
+    span:
+    - body
+    - 5126
+    - 5126
+  label: 南翔寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-52
+    span:
+    - body
+    - 5157
+    - 5157
+  label: 鏡菴
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-53
+    span:
+    - body
+    - 5187
+    - 5187
+  label: 鴻福普同塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-54
+    span:
+    - body
+    - 5212
+    - 5212
+  label: 題墨竹
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-55
+    span:
+    - body
+    - 5255
+    - 5255
+  label: 福勝寺香風堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-56
+    span:
+    - body
+    - 5311
+    - 5311
+  label: 妙喜南還以偈迓之
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-57
+    span:
+    - body
+    - 5347
+    - 5347
+  label: 次萬年賁和尚韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-58
+    span:
+    - body
+    - 5410
+    - 5410
+  label: 寄中竺妙禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-59
+    span:
+    - body
+    - 5444
+    - 5444
+  label: 寄道場全和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-60
+    span:
+    - body
+    - 5478
+    - 5478
+  label: 寄󳵃堂仁和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-61
+    span:
+    - body
+    - 5561
+    - 5561
+  label: 寄體首座
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-62
+    span:
+    - body
+    - 5593
+    - 5593
+  label: 送能首座住紫籜
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-63
+    span:
+    - body
+    - 5627
+    - 5627
+  label: 送宣長老住林泉
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-64
+    span:
+    - body
+    - 5662
+    - 5662
+  label: 送九峯長老歸舊隱
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-65
+    span:
+    - body
+    - 5698
+    - 5698
+  label: 送之書記
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-66
+    span:
+    - body
+    - 5750
+    - 5750
+  label: 寄楊高士
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-67
+    span:
+    - body
+    - 5774
+    - 5774
+  label: 寄源大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-68
+    span:
+    - body
+    - 5802
+    - 5802
+  label: 送萬年化主兼簡妙淨居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-69
+    span:
+    - body
+    - 5840
+    - 5840
+  label: 送日本國覺阿金慶二禪人遊天台
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-70
+    span:
+    - body
+    - 5966
+    - 5966
+  label: 次陳秘書韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-71
+    span:
+    - body
+    - 6055
+    - 6055
+  label: 次陳判院韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-72
+    span:
+    - body
+    - 6088
+    - 6088
+  label: 示無住道人
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-73
+    span:
+    - body
+    - 6121
+    - 6121
+  label: 示幹水碓化士
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-74
+    span:
+    - body
+    - 6155
+    - 6155
+  label: 赴鴻福示眾
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-75
+    span:
+    - body
+    - 6188
+    - 6188
+  label: 送楊高士歸蜀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-76
+    span:
+    - body
+    - 6250
+    - 6250
+  label: 寄驥禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-77
+    span:
+    - body
+    - 6282
+    - 6282
+  label: 送惠冲禪客
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-78
+    span:
+    - body
+    - 6369
+    - 6369
+  label: 送了禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-79
+    span:
+    - body
+    - 6401
+    - 6401
+  label: 示禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-80
+    span:
+    - body
+    - 6572
+    - 6572
+  label: 示化士
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-81
+    span:
+    - body
+    - 6753
+    - 6753
+  label: 洪秀才乞頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-82
+    span:
+    - body
+    - 6786
+    - 6786
+  label: 陳道士乞頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-83
+    span:
+    - body
+    - 6819
+    - 6819
+  label: 東陽光化士乞頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-84
+    span:
+    - body
+    - 6854
+    - 6854
+  label: 贈演說人
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-85
+    span:
+    - body
+    - 6914
+    - 6914
+  label: 漁父詞四首
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-86
+    span:
+    - body
+    - 6919
+    - 6919
+  label: 德山和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-87
+    span:
+    - body
+    - 6985
+    - 6985
+  label: 臨濟和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-88
+    span:
+    - body
+    - 7050
+    - 7050
+  label: 佛果禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-89
+    span:
+    - body
+    - 7116
+    - 7116
+  label: 瞎堂自述
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-90
+    span:
+    - body
+    - 7182
+    - 7182
+  label: 自讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-91
+    span:
+    - body
+    - 7184
+    - 7184
+  label: 禪人寫師真請讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-92
+    span:
+    - body
+    - 8611
+    - 8611
+  label: 為月堂和尚入壙
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-93
+    span:
+    - body
+    - 8876
+    - 8876
+  label: 為了禪人秉炬
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-94
+    span:
+    - body
+    - 9011
+    - 9011
+  label: 為老隆上座秉炬
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-95
+    span:
+    - body
+    - 9119
+    - 9119
+  label: 為密上座秉炬
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-96
+    span:
+    - body
+    - 9203
+    - 9203
+  label: 為曹印錄秉炬
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-97
+    span:
+    - body
+    - 9339
+    - 9339
+  label: 為陳宣教除靈
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-98
+    span:
+    - body
+    - 9459
+    - 9459
+  label: 李賢良為小賢良周周宮人入骨
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-99
+    span:
+    - body
+    - 9591
+    - 9591
+  label: No. 1360-E
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0294_X_004-mulu-100
+    span:
+    - body
+    - 9694
+    - 9694
+  label: No. 1360-F 特賜佛海禪師住靈隱　奏對語錄
+  type: mulu
+  level: 1
+hash: sha256:661f7e31289889027cc3b93486a02ad4517f76c0b657c0fadfd2d7ac937543f4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
