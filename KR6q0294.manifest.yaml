@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0294_000.yaml, hash: 'sha256:609e97571d5313f5bfda5dd85e365c424ff9525cbddf7b10e8de11e34fdf4c23'}
+  - {seq: 0, filename: KR6q0294_000.yaml, hash: 'sha256:838d949571202fe55066de3bf4e8d9bc6f981592ec6624a7fa385c30401343a1'}
   - {seq: 1, filename: KR6q0294_001.yaml, hash: 'sha256:5d2dd29c7ff2fd94c4a4cbc298c2523a53dea84bf2392093713ed08f83e3df58'}
   - {seq: 2, filename: KR6q0294_002.yaml, hash: 'sha256:6de13e43f22784df437761a7dc050597195c6acc18a4ebc40152f8cce21893d7'}
   - {seq: 3, filename: KR6q0294_003.yaml, hash: 'sha256:d6564a45b154ca692c23cf714634dfe5cba512ec3ceb53e680ac20dbe15a83da'}
   - {seq: 4, filename: KR6q0294_004.yaml, hash: 'sha256:328251a008c4301c079d051f120bc74174ae54198932e935049bd59f7d019c95'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0294_000.markers.yaml, hash: 'sha256:d0f05e88cf15c02f65f699843e39ebe6723bfff47f2b75908000011b32c41f69'}
+  - {seq: 0, role: markers, filename: assets/KR6q0294_000.markers.yaml, hash: 'sha256:7289c24430bf1a6ff1317f52262eb211d3ca8bd092490a69986f6c397df4ab79'}
   - {seq: 1, role: markers, filename: assets/KR6q0294_001.markers.yaml, hash: 'sha256:3f97ceea5c9043251ade6d27110378dc29dcb6913942c429e860b4bedcabcef0'}
   - {seq: 2, role: markers, filename: assets/KR6q0294_002.markers.yaml, hash: 'sha256:34a04c3362a3bd81ee4360909d1bf0e97d8d3b2a023cddc96fc02f860099571a'}
   - {seq: 3, role: markers, filename: assets/KR6q0294_003.markers.yaml, hash: 'sha256:d4bb0f132884a9554d795e837f4061649cbb10b9b4ccdbe1398a1206144f9f36'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0294_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1360-A
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0294_X_000-mulu-2
     span:
-    - front
+    - body
     - 106
     - 106
   label: 佛海瞎堂禪師廣錄目次
@@ -1413,7 +1413,7 @@ table_of_contents:
   label: No. 1360-F 特賜佛海禪師住靈隱　奏對語錄
   type: mulu
   level: 1
-hash: sha256:4b07c641d8f2a099c7e276cbc9ecfadba456dfd8947fe9daf387f85ef19e5bff
+hash: sha256:c62de34fbd061ed4d1bf833b5051a43514db34d3cc2a7e3df0c41886d7f4d622
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

@@ -1,14 +1,11 @@
 canonical_identifier: bkk:krp/KR6q0294/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 禪師所證廣大動便驚群奕世聲光終不可掩況復取信明主江湖光被服膺至結果收因無不挺異小師法壽以十二年機緣語要刊行於世欲䟦其後既十年為聚始末備知豈可無言也與師牛宿峯前相見底亦要作家點撿淳熈丁酉季春望日法姪或庵比丘師體敬書佛海瞎堂禪師廣錄目次序卷第一滁州龍蟠山壽聖禪院語錄滁州琅琊山開化禪院語錄婺州普濟禪院語錄衢州子湖山定業禪院語錄衢州報恩光孝禪院語錄潭州南嶽山南臺禪院語錄台州護國廣恩禪院語錄台州天台山景德國清禪寺語錄台州浮山鴻福禪寺語錄卷第二靈隱佛海禪師入內陞座錄卷第三序小參普說法語機緣卷第四頌古讚佛祖偈頌自讚䟦
   hash: sha256:dd9dc77597a0f26c99bd2e71b3274c68d9eba849ebc4cb00683247797c2d4edc
   markers:
   - {type: 序, offset: 0, content: No. 1360-A, id: KR6q0294_X_000-mulu-1, level: '1'}
   - {type: 其他, offset: 106, content: 佛海瞎堂禪師廣錄目次, id: KR6q0294_X_000-mulu-2, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 瞎堂慧遠禪師廣錄
   edition:
@@ -17,4 +14,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X69/X69n1360.xml
     old_id: X69n1360
-hash: sha256:20ba8da2fb9e1408f9da5de87b463d784de12d1c1430e01f612b0a5e87611948
+hash: sha256:de1806d193c4c69bef9b0856a94f0152920c66a67527733e74e268e17b0835b1

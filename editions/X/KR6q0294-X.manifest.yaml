@@ -19,13 +19,13 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0294_000-X.yaml, hash: 'sha256:20ba8da2fb9e1408f9da5de87b463d784de12d1c1430e01f612b0a5e87611948'}
+  - {seq: 0, filename: KR6q0294_000-X.yaml, hash: 'sha256:de1806d193c4c69bef9b0856a94f0152920c66a67527733e74e268e17b0835b1'}
   - {seq: 1, filename: KR6q0294_001-X.yaml, hash: 'sha256:e71b3857ef62d8d558c2ff15775733dc67aee4409f18cebbfca190cb1a3ef67e'}
   - {seq: 2, filename: KR6q0294_002-X.yaml, hash: 'sha256:00c7a5a4ef6bc7d24dfd2b4ca5b2c5eaf188d74ae70892c04bd8f38818ee29e5'}
   - {seq: 3, filename: KR6q0294_003-X.yaml, hash: 'sha256:2a232088086d95e2eeb0390ab1b1e629462726e4968636db007860232694ad3d'}
   - {seq: 4, filename: KR6q0294_004-X.yaml, hash: 'sha256:f1055113b969e160e48da1414090f665f4e919c55f6d2151771ed71cc8ca5afd'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0294_000-X.markers.yaml, hash: 'sha256:a63cfb577c64f2a5941981e9166f8d10b29e97f152b4949be5b8430f137dc304'}
+  - {seq: 0, role: markers, filename: assets/KR6q0294_000-X.markers.yaml, hash: 'sha256:4dff3972e42cbb3823629a2e28d0ba04196365012b8d80e0d4182a55fdc24854'}
   - {seq: 1, role: markers, filename: assets/KR6q0294_001-X.markers.yaml, hash: 'sha256:014c11ef646bd3002cdb3fb62a2cd42c7d77a59c431d85e76b589919d6b00ded'}
   - {seq: 2, role: markers, filename: assets/KR6q0294_002-X.markers.yaml, hash: 'sha256:2953cfd47756d7a6842e71af08862b4aee266a7fa515050cc95daf642645f468'}
   - {seq: 3, role: markers, filename: assets/KR6q0294_003-X.markers.yaml, hash: 'sha256:ff47106e566f76505a5c35e885a6f511aa355438b3fe9f6d2d106dc98416b840'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0294_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1360-A
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0294_X_000-mulu-2
     span:
-    - front
+    - body
     - 106
     - 106
   label: 佛海瞎堂禪師廣錄目次
@@ -1411,4 +1411,4 @@ table_of_contents:
   label: No. 1360-F 特賜佛海禪師住靈隱　奏對語錄
   type: mulu
   level: 1
-hash: sha256:f7401c93722651c248f70c66b2abb4db2fc36d6dac3d05390c0995014fa4e578
+hash: sha256:a358a7ac7a3533e35bc792800ae0312f396397ec7720f7d954a82cfcaf35397e
